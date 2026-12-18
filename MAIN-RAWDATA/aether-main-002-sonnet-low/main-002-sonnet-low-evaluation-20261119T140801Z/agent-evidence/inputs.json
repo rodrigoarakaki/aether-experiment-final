@@ -1,0 +1,7 @@
+{
+  "article_sha256": "bc8941e099d82521680b1b32426954dfe77b786e56739c9d993ae49d0d430365",
+  "prompt_sha256": "0287feee2bb16b10b4896800bb35ec852cc6dedd2f56858dbcae4c2efea79589",
+  "template_bundle_sha256": "f0e85b27cc0831ad47e68134521311a7bdab7b9168a5003ffb5e1deaca312e61",
+  "bundle_method": "SHA256 de linhas path<TAB>sha256<LF> para documentos 01-05",
+  "contract_sha256": "20d3814ff3615f41f4c7803e05c1e56f4cea55fd56270d6b66acb943092f0207"
+}

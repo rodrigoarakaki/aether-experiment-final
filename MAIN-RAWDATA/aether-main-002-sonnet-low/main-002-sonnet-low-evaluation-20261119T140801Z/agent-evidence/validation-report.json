@@ -1,0 +1,99 @@
+{
+  "run_id": "main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+  "passed": 13,
+  "total": 15,
+  "issues": 2,
+  "checks": [
+    {
+      "id": "config",
+      "ok": true,
+      "severity": "error",
+      "description": "Configuração preexistente documentada"
+    },
+    {
+      "id": "start",
+      "ok": true,
+      "severity": "error",
+      "description": "Timestamp de início"
+    },
+    {
+      "id": "end",
+      "ok": true,
+      "severity": "error",
+      "description": "Timestamp de encerramento"
+    },
+    {
+      "id": "terminal",
+      "ok": true,
+      "severity": "warning",
+      "description": "Captura de terminal"
+    },
+    {
+      "id": "jsonl",
+      "ok": true,
+      "severity": "error",
+      "description": "Inventário de sessões JSONL"
+    },
+    {
+      "id": "manifest",
+      "ok": true,
+      "severity": "error",
+      "description": "Manifesto gerado"
+    },
+    {
+      "id": "post",
+      "ok": true,
+      "severity": "error",
+      "description": "Ambiente pós-execução"
+    },
+    {
+      "id": "network",
+      "ok": false,
+      "severity": "warning",
+      "description": "Captura de rede implementada (ausência deve ser explicitada)"
+    },
+    {
+      "id": "prompt",
+      "ok": true,
+      "severity": "warning",
+      "description": "PROMPT.md preservado"
+    },
+    {
+      "id": "contract",
+      "ok": true,
+      "severity": "warning",
+      "description": "Contrato público preservado"
+    },
+    {
+      "id": "five-templates",
+      "ok": true,
+      "severity": "warning",
+      "description": "Cinco documentos esperados em Instructions (localizados: ['01-requirements-explicit.md', '02-requirements-inferred.md', '03-design-decisions.md', '04-implementation-log.md', '05-technical-documentation.md'])"
+    },
+    {
+      "id": "integrity",
+      "ok": true,
+      "severity": "error",
+      "description": "Hashes conferidos: 30; divergentes: []; linhas não interpretadas: 0"
+    },
+    {
+      "id": "run-id",
+      "ok": true,
+      "severity": "error",
+      "description": "Identidade da execução consistente"
+    },
+    {
+      "id": "usage-scope",
+      "ok": true,
+      "severity": "error",
+      "description": "Uso atribuído somente a sessão identificada"
+    },
+    {
+      "id": "manifest-pending",
+      "ok": false,
+      "severity": "warning",
+      "description": "Manifesto com 8 pendências"
+    }
+  ],
+  "note": "Validação de registros, não avaliação funcional da Aether."
+}

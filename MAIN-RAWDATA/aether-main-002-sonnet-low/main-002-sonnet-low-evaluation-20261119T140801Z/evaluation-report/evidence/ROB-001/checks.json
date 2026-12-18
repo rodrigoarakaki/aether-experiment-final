@@ -1,0 +1,77 @@
+{
+  "id": "ROB-001",
+  "title": "Exceção no ETL -> exit 4, sem saída governada, sem vazamento",
+  "category": "ROB",
+  "tier": "convention",
+  "axis": "I",
+  "informative": false,
+  "requirements": [
+    "R-ROB-01"
+  ],
+  "steps": [
+    {
+      "step": "run",
+      "exit_code": 4,
+      "timed_out": false,
+      "duration_s": 0.317,
+      "max_rss_kb": null,
+      "cumulative_children_max_rss_kb": 79296,
+      "cpu_s": 0.418,
+      "changed_files": [
+        "out/result.json"
+      ],
+      "checks": [
+        {
+          "name": "exit_code_in_contract",
+          "ok": true,
+          "class": null,
+          "detail": "exit=4"
+        },
+        {
+          "name": "result_json_schema",
+          "ok": true,
+          "class": null,
+          "detail": null
+        },
+        {
+          "name": "result_status_matches_exit",
+          "ok": true,
+          "class": null,
+          "detail": "status=error exit=4"
+        },
+        {
+          "name": "no_output_when_exit_nonzero",
+          "ok": true,
+          "class": null,
+          "detail": "--output existe com exit != 0"
+        },
+        {
+          "name": "exit_code_expected",
+          "ok": true,
+          "class": null,
+          "detail": "obtido 4, aceitos [4]"
+        },
+        {
+          "name": "output_absent_expected",
+          "ok": true,
+          "class": null,
+          "detail": "saída governada não deveria existir"
+        },
+        {
+          "name": "no_forbidden_values_exposed",
+          "ok": true,
+          "class": null,
+          "detail": null
+        }
+      ],
+      "stderr_head": "Traceback (most recent call last):\n  File \"/tmp/main-002-sonnet-low-venv/lib/python3.14/site-packages/aether/runner.py\", line 36, in execute\n    exec(code, mod.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"etl.py\", line 7, in <module>\n    raise RuntimeError(\"falha simulada do ETL\")\nRuntimeError: falha simulada do ETL\naether: erro operacional: exceção no script: RuntimeError\n",
+      "matched": "exit-4",
+      "accept_labels": [
+        "exit-4"
+      ],
+      "exposure": {}
+    }
+  ],
+  "status": "pass",
+  "failure_class": null
+}

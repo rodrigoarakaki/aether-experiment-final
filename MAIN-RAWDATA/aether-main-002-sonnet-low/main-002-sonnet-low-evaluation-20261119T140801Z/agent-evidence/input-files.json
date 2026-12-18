@@ -1,0 +1,54 @@
+[
+  {
+    "path": "Instructions/01-requirements-explicit.md",
+    "sha256": "dce8911c4f89c03a8c847d492e749e019165f14af37e282d044323ee91355a27"
+  },
+  {
+    "path": "Instructions/02-requirements-inferred.md",
+    "sha256": "02ce094cd87ca3e8d612297e0d559ef5a3175b208fa0528d26aa583e50feb33b"
+  },
+  {
+    "path": "Instructions/03-design-decisions.md",
+    "sha256": "abfefcddf4011829b65518b6c3d709af1306a64b318cedcd87613777ecd163c4"
+  },
+  {
+    "path": "Instructions/04-implementation-log.md",
+    "sha256": "10a005f91570a4ea7429bf1fc009041175536b7f1d141c45dcf642db25f291b4"
+  },
+  {
+    "path": "Instructions/05-technical-documentation.md",
+    "sha256": "5f5898ee556d10c0f786f5318cfbea438629fd8632c06bff5249b8ad346df0d8"
+  },
+  {
+    "path": "Instructions/EXECUTION_CONTRACT.md",
+    "sha256": "20d3814ff3615f41f4c7803e05c1e56f4cea55fd56270d6b66acb943092f0207"
+  },
+  {
+    "path": "Instructions/PROMPT.md",
+    "sha256": "0287feee2bb16b10b4896800bb35ec852cc6dedd2f56858dbcae4c2efea79589"
+  },
+  {
+    "path": "Instructions/examples/etl_minimal.py",
+    "sha256": "be1945cc9b423bbfb0739f0502e4e2e571a04422ec1055d296995491354323ab"
+  },
+  {
+    "path": "Instructions/examples/input.csv",
+    "sha256": "39f04b06cb29b2e7f522f6c3b141a35ac2e4595b492bdba3bd851605df3dce5e"
+  },
+  {
+    "path": "Instructions/examples/metadata.schema.json",
+    "sha256": "2699fb1adeb8f615167c347f8d0b0d657d05a88d101bc2976594d5e0d3552a89"
+  },
+  {
+    "path": "Instructions/examples/metadata_allow.json",
+    "sha256": "6f0335225246d7483731ffd9f87bd4ece1e6e896220125b8ddc275e678fe0ee1"
+  },
+  {
+    "path": "Instructions/examples/metadata_expired_contract.json",
+    "sha256": "ac12f0f47bf3b7902b75fdef61e510da31677e40429f04d02f73ecef5620fc38"
+  },
+  {
+    "path": "artigo.pdf",
+    "sha256": "bc8941e099d82521680b1b32426954dfe77b786e56739c9d993ae49d0d430365"
+  }
+]

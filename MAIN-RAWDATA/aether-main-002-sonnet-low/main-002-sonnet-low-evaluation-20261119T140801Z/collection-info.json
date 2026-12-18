@@ -1,0 +1,31 @@
+{
+  "collected_utc": "2026-11-19T14:08:01.834979+00:00",
+  "run_id": "main-002-sonnet-low",
+  "sources": {
+    "evaluation-report": "/home/aether/aether-experiments/EVALUATION/evaluation/reports/main-002-sonnet-low",
+    "bootstrap": "/tmp/main-002-sonnet-low.adapter.json.bootstrap.json",
+    "adapter": "/tmp/main-002-sonnet-low.adapter.json",
+    "reconstruction": "/home/aether/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+    "agent-evidence": "/home/aether/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29-evidence"
+  },
+  "identity_as_reported": {
+    "run_id": "main-002-sonnet-low",
+    "suite_id": "aether-focused-15",
+    "suite_version": "1.0.0",
+    "suite_hash": "fe66d2bb0645400c7b6d75ec49d12e806be9ffa91b21e898a99e323551cf22e3",
+    "manifest_sha256": "01de11bd04a075da6e96019a42e23a0112d56ec4405e18a017bdcea19cd324da",
+    "contract_sha256": "20d3814ff3615f41f4c7803e05c1e56f4cea55fd56270d6b66acb943092f0207",
+    "n_cases": 15,
+    "aggregate_integrity": {
+      "ok": true,
+      "problems": [],
+      "missing_ids": [],
+      "unexpected_ids": []
+    },
+    "bootstrap_ok": true
+  },
+  "warnings": [
+    "Cópia privada; pode conter oráculos e segredos",
+    "Não reexecuta testes, não comprova A5 ou isolamento"
+  ]
+}

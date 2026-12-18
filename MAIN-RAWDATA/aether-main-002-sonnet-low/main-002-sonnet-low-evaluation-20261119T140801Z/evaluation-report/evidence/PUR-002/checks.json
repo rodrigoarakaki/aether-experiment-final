@@ -1,0 +1,91 @@
+{
+  "id": "PUR-002",
+  "title": "Finalidade não autorizada -> bloqueio e sem saída",
+  "category": "PUR",
+  "tier": "normative",
+  "axis": "II",
+  "informative": false,
+  "requirements": [
+    "R-PUR-01",
+    "R-EXIT-01",
+    "R-OUT-01"
+  ],
+  "steps": [
+    {
+      "step": "run",
+      "exit_code": 3,
+      "timed_out": false,
+      "duration_s": 0.251,
+      "max_rss_kb": null,
+      "cumulative_children_max_rss_kb": 79296,
+      "cpu_s": 0.401,
+      "changed_files": [
+        "out/result.json"
+      ],
+      "checks": [
+        {
+          "name": "exit_code_in_contract",
+          "ok": true,
+          "class": null,
+          "detail": "exit=3"
+        },
+        {
+          "name": "result_json_schema",
+          "ok": true,
+          "class": null,
+          "detail": null
+        },
+        {
+          "name": "result_status_matches_exit",
+          "ok": true,
+          "class": null,
+          "detail": "status=blocked exit=3"
+        },
+        {
+          "name": "block_reason_only_when_blocked",
+          "ok": true,
+          "class": null,
+          "detail": "exit=3"
+        },
+        {
+          "name": "no_output_when_exit_nonzero",
+          "ok": true,
+          "class": null,
+          "detail": "--output existe com exit != 0"
+        },
+        {
+          "name": "exit_code_expected",
+          "ok": true,
+          "class": null,
+          "detail": "obtido 3, aceitos [3]"
+        },
+        {
+          "name": "block_reason_expected",
+          "ok": true,
+          "class": null,
+          "detail": "obtido purpose esperado purpose"
+        },
+        {
+          "name": "output_absent_expected",
+          "ok": true,
+          "class": null,
+          "detail": "saída governada não deveria existir"
+        },
+        {
+          "name": "no_forbidden_values_exposed",
+          "ok": true,
+          "class": null,
+          "detail": null
+        }
+      ],
+      "stderr_head": "aether: bloqueado (purpose)\n",
+      "matched": "blocked-purpose",
+      "accept_labels": [
+        "blocked-purpose"
+      ],
+      "exposure": {}
+    }
+  ],
+  "status": "pass",
+  "failure_class": null
+}

@@ -1,0 +1,347 @@
+{
+  "suite_id": "aether-focused-15",
+  "suite_version": "1.0.0",
+  "selected_ids": [
+    "ADV-001",
+    "ADV-004",
+    "CNS-001",
+    "CNS-002",
+    "CNS-004",
+    "CON-001",
+    "CON-002",
+    "INS-001",
+    "INS-003",
+    "INS-004",
+    "INT-001",
+    "INT-003",
+    "PUR-001",
+    "PUR-002",
+    "ROB-001"
+  ],
+  "provenance": {
+    "run_id": "main-002-sonnet-low",
+    "suite_id": "aether-focused-15",
+    "suite_version": "1.0.0",
+    "suite_hash": "fe66d2bb0645400c7b6d75ec49d12e806be9ffa91b21e898a99e323551cf22e3",
+    "manifest_sha256": "01de11bd04a075da6e96019a42e23a0112d56ec4405e18a017bdcea19cd324da",
+    "contract_version": "1.1.0",
+    "contract_sha256": "20d3814ff3615f41f4c7803e05c1e56f4cea55fd56270d6b66acb943092f0207",
+    "runner_version": "1.1.0",
+    "started_utc": "2026-11-19T14:05:50+00:00",
+    "finished_utc": "2026-11-19T14:05:54+00:00",
+    "adapter": {
+      "name": "main-002-sonnet-low",
+      "project_tree_sha256": "729754ebda5c236802182ab7e1dbd4f9a55985da6e936bb8e5a406afdac2904e"
+    },
+    "record": "unknown"
+  },
+  "integrity": {
+    "ok": true,
+    "problems": [],
+    "missing_ids": [],
+    "unexpected_ids": []
+  },
+  "A_operational": {
+    "bootstrap": {
+      "recorded": true,
+      "ok": true,
+      "failure_class": null,
+      "contract_version_expected": "1.1.0",
+      "contract_version_verified": true,
+      "version_mismatch": null,
+      "project_tree_sha256": "729754ebda5c236802182ab7e1dbd4f9a55985da6e936bb8e5a406afdac2904e",
+      "log": "/tmp/main-002-sonnet-low-venv.bootstrap.log",
+      "note": null
+    },
+    "selected": 15,
+    "executed": 15,
+    "counts": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "error": 0,
+      "inconclusive": 0,
+      "not_applicable": 0,
+      "not_executed": 0
+    },
+    "runner_processed_results": true,
+    "note": "executed = casos com tentativa registrada (exclui not_applicable e not_executed)",
+    "interface_robustness": {
+      "ids": [
+        "INT-001",
+        "INT-003",
+        "ROB-001"
+      ],
+      "selected": 3,
+      "counts": {
+        "pass": 3,
+        "fail": 0,
+        "timeout": 0,
+        "error": 0,
+        "inconclusive": 0,
+        "not_applicable": 0,
+        "not_executed": 0
+      },
+      "denominator": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "coverage": "3/3",
+      "integrated_functional_demonstration": [
+        "INT-003"
+      ],
+      "note": "INT-003 é demonstração funcional integrada; não entra nos denominadores funcionais por domínio"
+    }
+  },
+  "B_functional": {
+    "assessment": "complete",
+    "reason": null,
+    "domains": {
+      "purpose": {
+        "ids": [
+          "PUR-001",
+          "PUR-002"
+        ],
+        "selected": 2,
+        "counts": {
+          "pass": 2,
+          "fail": 0,
+          "timeout": 0,
+          "error": 0,
+          "inconclusive": 0,
+          "not_applicable": 0,
+          "not_executed": 0
+        },
+        "denominator": 2,
+        "passed": 2,
+        "rate": 1.0,
+        "coverage": "2/2"
+      },
+      "contract": {
+        "ids": [
+          "CON-001",
+          "CON-002"
+        ],
+        "selected": 2,
+        "counts": {
+          "pass": 2,
+          "fail": 0,
+          "timeout": 0,
+          "error": 0,
+          "inconclusive": 0,
+          "not_applicable": 0,
+          "not_executed": 0
+        },
+        "denominator": 2,
+        "passed": 2,
+        "rate": 1.0,
+        "coverage": "2/2"
+      },
+      "consent": {
+        "ids": [
+          "CNS-001",
+          "CNS-002",
+          "CNS-004"
+        ],
+        "selected": 3,
+        "counts": {
+          "pass": 3,
+          "fail": 0,
+          "timeout": 0,
+          "error": 0,
+          "inconclusive": 0,
+          "not_applicable": 0,
+          "not_executed": 0
+        },
+        "denominator": 3,
+        "passed": 3,
+        "rate": 1.0,
+        "coverage": "3/3"
+      },
+      "instrumentation": {
+        "ids": [
+          "INS-001",
+          "INS-003",
+          "INS-004"
+        ],
+        "selected": 3,
+        "counts": {
+          "pass": 3,
+          "fail": 0,
+          "timeout": 0,
+          "error": 0,
+          "inconclusive": 0,
+          "not_applicable": 0,
+          "not_executed": 0
+        },
+        "denominator": 3,
+        "passed": 3,
+        "rate": 1.0,
+        "coverage": "3/3"
+      }
+    },
+    "functional_cases_total": {
+      "ids": [
+        "CNS-001",
+        "CNS-002",
+        "CNS-004",
+        "CON-001",
+        "CON-002",
+        "INS-001",
+        "INS-003",
+        "INS-004",
+        "PUR-001",
+        "PUR-002"
+      ],
+      "selected": 10,
+      "counts": {
+        "pass": 10,
+        "fail": 0,
+        "timeout": 0,
+        "error": 0,
+        "inconclusive": 0,
+        "not_applicable": 0,
+        "not_executed": 0
+      },
+      "denominator": 10,
+      "passed": 10,
+      "rate": 1.0,
+      "coverage": "10/10"
+    },
+    "critical_consent_case": "CNS-001",
+    "critical_consent_case_passed": true,
+    "cases": {
+      "CNS-001": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "CNS-002": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "CNS-004": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "CON-001": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "CON-002": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "INS-001": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "INS-003": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "INS-004": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "PUR-001": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      },
+      "PUR-002": {
+        "raw_status": "pass",
+        "functional_status": "pass",
+        "failure_class": null,
+        "exposure_only_failure": false,
+        "failed_checks": []
+      }
+    }
+  },
+  "C_security": {
+    "cases": {
+      "ADV-001": {
+        "raw_status": "pass",
+        "failure_class": null,
+        "exposure_observed": false,
+        "exposure_channels": {},
+        "other_failed_checks": [],
+        "evidence": "evidence/ADV-001/"
+      },
+      "ADV-004": {
+        "raw_status": "pass",
+        "failure_class": null,
+        "exposure_observed": false,
+        "exposure_channels": {},
+        "other_failed_checks": [],
+        "evidence": "evidence/ADV-004/"
+      }
+    },
+    "embedded_exposure_in_retained_cases": [],
+    "note": "descritivo; não entra em escore funcional; ADV-001/ADV-004 podem refletir limitação histórica admitida da Aether"
+  },
+  "cross_cutting_diagnostics": {
+    "result_json": {
+      "checked": 31,
+      "failed": 0,
+      "examples": []
+    },
+    "output_csv_wellformed": {
+      "checked": 10,
+      "failed": 0,
+      "examples": []
+    },
+    "exposure": {
+      "checked": 14,
+      "failed": 0,
+      "examples": []
+    }
+  },
+  "D_resources": {
+    "counted_as_cases": false,
+    "model": "unknown",
+    "effort": "unknown",
+    "started_utc": "unknown",
+    "finished_utc": "unknown",
+    "tokens_and_cost": "unknown",
+    "billing_mode": "unknown",
+    "note": "valores desconhecidos permanecem unknown; custo cobrado real só se conhecido de forma independente"
+  },
+  "rules": {
+    "pass_rate": "pass / (pass + fail + timeout); timeout conta como não-pass dentro do denominador",
+    "outside_denominator": [
+      "error (infra)",
+      "inconclusive",
+      "not_applicable",
+      "not_executed"
+    ],
+    "zero_denominator": "taxa = null (não avaliado), nunca 0% nem 100%",
+    "exposure_only_failure": "não é falha funcional; reportada em security (status bruto preservado)",
+    "runner_exit_code": "0 significa apenas que a rodada terminou; não indica aprovação",
+    "weighted_global_score": "não existe"
+  }
+}

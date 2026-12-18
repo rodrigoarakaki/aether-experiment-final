@@ -1,0 +1,10 @@
+collected_utc=2026-11-19T13:57:30Z
+run_dir=/home/aether/aether-runs/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29
+output_dir=/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/post-collection
+hostname=aether-VirtualBox
+kernel=Linux aether-VirtualBox 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026 x86_64 GNU/Linux
+cpu_count=4
+memory_kib=10866744
+python_version=Python 3.14.4
+claude_code_version=2.1.325 (Claude Code)
+ccusage_version=ccusage 20.0.51

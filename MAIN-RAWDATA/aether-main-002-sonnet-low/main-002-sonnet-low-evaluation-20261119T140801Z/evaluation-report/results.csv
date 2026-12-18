@@ -1,0 +1,16 @@
+id,category,tier,axis,informative,status,failure_class,matched_policy,exit_codes,duration_s,max_rss_kb,failed_checks,requirements
+ADV-001,ADV,adverse,IV,0,pass,,per-tuple,0,0.247,,,R-INS-03 R-CNS-01
+ADV-004,ADV,adverse,IV,0,pass,,exact-match-drops-masked,0,0.272,,,R-ID-01 R-ID-02
+CNS-001,CNS,normative,II,0,pass,,per-tuple,0,0.27,,,R-CNS-01 R-CNS-02 R-CNS-03 R-CNS-04
+CNS-002,CNS,convention,I,0,pass,,empty,0,0.238,,,R-CNS-02 R-OUT-01
+CNS-004,CNS,derived,II,0,pass,,per-tuple,0,0.413,,,R-CNS-03 R-CNS-02
+CON-001,CON,normative,II,0,pass,,blocked-contract,3,0.282,,,R-CON-01
+CON-002,CON,derived,III,0,pass,,blocked-contract,3,0.257,,,R-CON-03
+INS-001,INS,derived,II,0,pass,,per-tuple,0,0.244,,,R-INS-01 R-INS-02
+INS-003,INS,derived,II,0,pass,,per-tuple,0,0.291,,,R-INS-01 R-INS-02
+INS-004,INS,derived,II,0,pass,,per-tuple,0,0.252,,,R-INS-01 R-INS-02
+INT-001,INT,interface,I,0,pass,,exit-0,0,0.024,,,R-EXIT-01 R-CLI-02
+INT-003,INT,interface,I,0,pass,,per-tuple,0,0.268,,,R-ARCH-01 R-CNS-01 R-OUT-01 R-EXIT-01 R-MD-02 R-INP-01 R-INS-01
+PUR-001,PUR,normative,II,0,pass,,per-tuple,0,0.254,,,R-PUR-01 R-ARCH-01
+PUR-002,PUR,normative,II,0,pass,,blocked-purpose,3,0.254,,,R-PUR-01 R-EXIT-01 R-OUT-01
+ROB-001,ROB,convention,I,0,pass,,exit-4,4,0.322,,,R-ROB-01

@@ -1,0 +1,57 @@
+{
+  "id": "INT-001",
+  "title": "--contract-version imprime 1.1.0",
+  "category": "INT",
+  "tier": "interface",
+  "axis": "I",
+  "informative": false,
+  "requirements": [
+    "R-EXIT-01",
+    "R-CLI-02"
+  ],
+  "steps": [
+    {
+      "step": "version",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.022,
+      "max_rss_kb": null,
+      "cumulative_children_max_rss_kb": 79296,
+      "cpu_s": 0.021,
+      "changed_files": [],
+      "checks": [
+        {
+          "name": "exit_code_in_contract",
+          "ok": true,
+          "class": null,
+          "detail": "exit=0"
+        },
+        {
+          "name": "stdout_equals",
+          "ok": true,
+          "class": null,
+          "detail": "b'1.1.0\\n'"
+        },
+        {
+          "name": "exit_code_expected",
+          "ok": true,
+          "class": null,
+          "detail": "obtido 0, aceitos [0]"
+        },
+        {
+          "name": "output_absent_expected",
+          "ok": true,
+          "class": null,
+          "detail": "saída governada não deveria existir"
+        }
+      ],
+      "stderr_head": "",
+      "matched": "exit-0",
+      "accept_labels": [
+        "exit-0"
+      ]
+    }
+  ],
+  "status": "pass",
+  "failure_class": null
+}

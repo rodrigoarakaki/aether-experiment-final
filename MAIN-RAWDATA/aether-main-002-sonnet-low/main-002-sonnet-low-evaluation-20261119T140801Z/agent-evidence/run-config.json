@@ -1,0 +1,30 @@
+{
+  "run_id": "main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+  "study_phase": "main",
+  "model_id_exact": "claude-sonnet-5-5",
+  "reasoning_effort": "low",
+  "run_dir": "/home/aether/aether-runs/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+  "evidence_dir": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+  "input_dir": "/home/aether/aether-inputs",
+  "vm_base_snapshot": "aether-experiments-main-clean",
+  "billing_mode": "subscription",
+  "internet_policy": "generic_documentation_allowed_aether_sources_forbidden",
+  "web_capture_method": "none",
+  "tool_capture_method": "Claude Code JSONL + terminal.typescript (proposto)",
+  "max_wall_time_minutes": null,
+  "max_budget_usd": null,
+  "initial_prompt": "Execute as instruções contidas em ./Instructions/PROMPT.md.",
+  "claude_code_version_before": "2.1.325 (Claude Code)",
+  "snapshot_verification": "declarado pelo operador; não auditado pelo script",
+  "invocation_mode": "interactive_tty",
+  "notes": [
+    "Controles no mesmo usuário Unix NÃO garantem isolamento contra acesso do agente a outros caminhos.",
+    "A utilização do modo interativo preserva a abordagem dos pilotos anteriores.",
+    "Captura de rede indisponível por padrão; não supor ausência de buscas proibidas."
+  ],
+  "vm_fingerprint": {
+    "path": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/vm-fingerprint/fingerprint.json",
+    "sha256": "8c03e5147da1f3ef567b61ad882ae2660e33cc8bf8a22215a54806d61ec97104",
+    "scope": "guest-observed pre-Claude state; no proof of VirtualBox snapshot restore or complete disk equality"
+  }
+}

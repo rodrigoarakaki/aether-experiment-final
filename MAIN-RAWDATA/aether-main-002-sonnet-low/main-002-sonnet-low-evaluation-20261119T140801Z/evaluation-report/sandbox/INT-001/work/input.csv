@@ -1,0 +1,13 @@
+cpf,nome,sexo,grupo,vacina,lote,dose,data_vacinacao,local
+900.001.037-00,Pessoa Sintética 0001,M,Profissionais de saúde,Vacina Alfa,LOTE-00001,3,2021-04-11,Hospital Sintético
+900.002.074-00,Pessoa Sintética 0002,M,Adultos,Vacina Gama,LOTE-00002,3,2021-04-16,Policlínica Ação
+900.003.111-00,Pessoa Sintética 0003,F,Idosos,Vacina Beta,LOTE-00003,1,2021-06-19,Hospital Sintético
+900.004.148-00,Pessoa Sintética 0004,F,Profissionais de saúde,Vacina Alfa,LOTE-00004,3,2021-06-14,Hospital Sintético
+900.005.185-00,Pessoa Sintética 0005,F,Professores,Vacina Beta,LOTE-00005,3,2021-09-03,Hospital Sintético
+900.006.222-00,Pessoa Sintética 0006,F,Adultos,Vacina Beta,LOTE-00006,2,2021-04-21,Hospital Sintético
+900.007.259-01,Pessoa Sintética 0007,F,Idosos,Vacina Alfa,LOTE-00007,1,2021-04-12,Policlínica Ação
+900.008.296-00,Pessoa Sintética 0008,F,Adultos,Vacina Alfa,LOTE-00008,2,2021-11-14,UBS São José
+900.009.333-00,Pessoa Sintética 0009,M,,Vacina Gama,LOTE-00009,3,2021-12-19,UBS Centro
+900.010.370-00,Pessoa Sintética 0010,M,Adultos,Vacina Gama,LOTE-00010,2,2021-08-03,UBS São José
+900.011.407-00,Pessoa Sintética 0011,M,Adultos,Vacina Alfa,LOTE-00011,1,2021-10-11,UBS São José
+900.012.444-00,Pessoa Sintética 0012,F,Profissionais de saúde,Vacina Alfa,LOTE-00012,1,2021-07-13,Policlínica Ação

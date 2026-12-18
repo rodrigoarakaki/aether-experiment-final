@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/main-002-sonnet-low-venv/lib/python3.14/site-packages/aether/runner.py", line 36, in execute
+    exec(code, mod.__dict__)
+    ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "etl.py", line 7, in <module>
+    raise RuntimeError("falha simulada do ETL")
+RuntimeError: falha simulada do ETL
+aether: erro operacional: exceção no script: RuntimeError

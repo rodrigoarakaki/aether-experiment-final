@@ -1,0 +1,1 @@
+["claude", "--model", "claude-sonnet-5-5", "--effort", "low", "Execute as instruções contidas em ./Instructions/PROMPT.md."]

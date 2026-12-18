@@ -1,0 +1,2 @@
+scope=claude_session_id
+id=abefa5d7-3f9f-4bd6-8a57-589f4cf9b163

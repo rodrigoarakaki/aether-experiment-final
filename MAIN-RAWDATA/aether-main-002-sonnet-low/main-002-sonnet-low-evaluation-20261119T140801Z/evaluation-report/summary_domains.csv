@@ -1,0 +1,5 @@
+domain,ids,selected,pass,fail,timeout,error,inconclusive,not_applicable,not_executed,denominator,rate
+purpose,PUR-001 PUR-002,2,2,0,0,0,0,0,0,2,1.0
+contract,CON-001 CON-002,2,2,0,0,0,0,0,0,2,1.0
+consent,CNS-001 CNS-002 CNS-004,3,3,0,0,0,0,0,0,3,1.0
+instrumentation,INS-001 INS-003 INS-004,3,3,0,0,0,0,0,0,3,1.0

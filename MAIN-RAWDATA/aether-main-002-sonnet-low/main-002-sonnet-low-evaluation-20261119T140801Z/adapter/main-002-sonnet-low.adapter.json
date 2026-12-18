@@ -1,0 +1,8 @@
+{
+  "name": "main-002-sonnet-low",
+  "python": "/tmp/main-002-sonnet-low-venv/bin/python",
+  "project_dir": "/home/aether/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+  "project_tree_sha256": "729754ebda5c236802182ab7e1dbd4f9a55985da6e936bb8e5a406afdac2904e",
+  "command_prefix": [],
+  "env_extra": {}
+}

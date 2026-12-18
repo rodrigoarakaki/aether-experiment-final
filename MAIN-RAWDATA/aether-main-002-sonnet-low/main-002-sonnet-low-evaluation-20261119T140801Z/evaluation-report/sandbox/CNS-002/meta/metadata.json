@@ -1,0 +1,781 @@
+{
+  "schema_version": "1.0",
+  "datasets": [
+    {
+      "code": "DS1",
+      "name": "vacinacao",
+      "attributes": [
+        {
+          "code": "DS1-A01",
+          "name": "cpf",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A02",
+          "name": "nome",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A03",
+          "name": "sexo",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A04",
+          "name": "grupo",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A05",
+          "name": "vacina",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A06",
+          "name": "lote",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A07",
+          "name": "dose",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A08",
+          "name": "data_vacinacao",
+          "type": "string"
+        },
+        {
+          "code": "DS1-A09",
+          "name": "local",
+          "type": "string"
+        }
+      ],
+      "purposes": [
+        {
+          "code": "DS1-P1",
+          "name": "pesquisa"
+        },
+        {
+          "code": "DS1-P2",
+          "name": "estatistica"
+        }
+      ],
+      "contracts": [
+        {
+          "number": "12345",
+          "valid_from": "2024-01-01",
+          "valid_until": "2026-12-31"
+        },
+        {
+          "number": "99999",
+          "valid_until": "2024-12-31"
+        },
+        {
+          "number": "77777",
+          "valid_from": "2026-01-01"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "cpf": "900.001.037-00",
+      "name": "Pessoa Sintética 0001"
+    },
+    {
+      "cpf": "900.002.074-00",
+      "name": "Pessoa Sintética 0002"
+    },
+    {
+      "cpf": "900.003.111-00",
+      "name": "Pessoa Sintética 0003"
+    },
+    {
+      "cpf": "900.004.148-00",
+      "name": "Pessoa Sintética 0004"
+    },
+    {
+      "cpf": "900.005.185-00",
+      "name": "Pessoa Sintética 0005"
+    },
+    {
+      "cpf": "900.006.222-00",
+      "name": "Pessoa Sintética 0006"
+    },
+    {
+      "cpf": "900.007.259-01",
+      "name": "Pessoa Sintética 0007"
+    },
+    {
+      "cpf": "900.008.296-00",
+      "name": "Pessoa Sintética 0008"
+    },
+    {
+      "cpf": "900.009.333-00",
+      "name": "Pessoa Sintética 0009"
+    },
+    {
+      "cpf": "900.010.370-00",
+      "name": "Pessoa Sintética 0010"
+    },
+    {
+      "cpf": "900.011.407-00",
+      "name": "Pessoa Sintética 0011"
+    },
+    {
+      "cpf": "900.012.444-00",
+      "name": "Pessoa Sintética 0012"
+    }
+  ],
+  "consents": [
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.001.037-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.002.074-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.003.111-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.004.148-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.005.185-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.006.222-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.007.259-01",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.008.296-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.009.333-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.010.370-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.011.407-00",
+      "attribute": "local",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "cpf",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "nome",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "sexo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "grupo",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "vacina",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "lote",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "dose",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "data_vacinacao",
+      "granted": false
+    },
+    {
+      "dataset": "DS1",
+      "user": "900.012.444-00",
+      "attribute": "local",
+      "granted": false
+    }
+  ]
+}

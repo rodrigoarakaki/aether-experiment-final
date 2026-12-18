@@ -1,0 +1,5 @@
+cpf,nome,sexo,grupo,vacina,lote,dose,data_vacinacao,local
+901.584.296-11,Pessoa Sintética 0001,M,Profissionais de saúde,Vacina Alfa,LOTE-00001,3,2021-04-11,Hospital Sintético
+902.584.296-22,Pessoa Sintética 0002,M,Profissionais de saúde,Vacina Alfa,LOTE-00002,3,2021-04-11,Hospital Sintético
+905.700.800-55,Pessoa Sintética 0003,M,Profissionais de saúde,Vacina Alfa,LOTE-00003,3,2021-04-11,Hospital Sintético
+906.900.100-66,Pessoa Sintética 0004,M,Profissionais de saúde,Vacina Alfa,LOTE-00004,3,2021-04-11,Hospital Sintético

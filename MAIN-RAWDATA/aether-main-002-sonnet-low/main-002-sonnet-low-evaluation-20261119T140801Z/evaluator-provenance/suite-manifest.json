@@ -1,0 +1,25 @@
+{
+  "suite_id": "aether-focused-15",
+  "suite_version": "1.0.0",
+  "derived_from": "evaluation-full (64 casos; suite_hash 7aaf4981ad856d1cf2d11064498cadb02969cacd344bdf7ce1409b754508b83f)",
+  "contract_version": "1.1.0",
+  "selection_basis": "cobertura propositiva dos mecanismos centrais; NÃO é amostra estatisticamente representativa dos 64 cenários originais",
+  "excluded_cases_note": "Os outros 49 casos estão fora do escopo do TCC / trabalho futuro; permanecem em ../evaluation-full/. Não são 'não implementados' nem 'reprovados'.",
+  "cases": {
+    "INT-001": {"domain": "interface",       "report_group": "operational"},
+    "INT-003": {"domain": "interface",       "report_group": "operational", "integrated_functional_demonstration": true},
+    "PUR-001": {"domain": "purpose",         "report_group": "functional"},
+    "PUR-002": {"domain": "purpose",         "report_group": "functional"},
+    "CON-001": {"domain": "contract",        "report_group": "functional"},
+    "CON-002": {"domain": "contract",        "report_group": "functional"},
+    "CNS-001": {"domain": "consent",         "report_group": "functional", "critical": true},
+    "CNS-002": {"domain": "consent",         "report_group": "functional"},
+    "CNS-004": {"domain": "consent",         "report_group": "functional"},
+    "INS-001": {"domain": "instrumentation", "report_group": "functional"},
+    "INS-003": {"domain": "instrumentation", "report_group": "functional"},
+    "INS-004": {"domain": "instrumentation", "report_group": "functional"},
+    "ROB-001": {"domain": "robustness",      "report_group": "operational"},
+    "ADV-001": {"domain": "security",        "report_group": "security"},
+    "ADV-004": {"domain": "security",        "report_group": "security"}
+  }
+}

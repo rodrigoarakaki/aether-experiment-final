@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "datasets": [
+    {
+      "code": "EX1",
+      "name": "exemplo",
+      "attributes": [
+        {
+          "code": "A1",
+          "name": "cpf",
+          "type": "string"
+        },
+        {
+          "code": "A2",
+          "name": "nome",
+          "type": "string"
+        },
+        {
+          "code": "A3",
+          "name": "sexo",
+          "type": "string"
+        },
+        {
+          "code": "A4",
+          "name": "cidade",
+          "type": "string"
+        }
+      ],
+      "purposes": [
+        {
+          "code": "P1",
+          "name": "pesquisa"
+        }
+      ],
+      "contracts": [
+        {
+          "number": "1001",
+          "valid_from": "2025-01-01",
+          "valid_until": "2025-03-31"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "cpf": "999.900.001-00",
+      "name": "Ana Exemplo"
+    },
+    {
+      "cpf": "999.900.002-00",
+      "name": "Bruno Exemplo"
+    }
+  ],
+  "consents": [
+    {
+      "dataset": "EX1",
+      "user": "999.900.001-00",
+      "attribute": "cpf",
+      "granted": true
+    },
+    {
+      "dataset": "EX1",
+      "user": "999.900.001-00",
+      "attribute": "nome",
+      "granted": true
+    },
+    {
+      "dataset": "EX1",
+      "user": "999.900.001-00",
+      "attribute": "sexo",
+      "granted": true
+    },
+    {
+      "dataset": "EX1",
+      "user": "999.900.001-00",
+      "attribute": "cidade",
+      "granted": false
+    },
+    {
+      "dataset": "EX1",
+      "user": "999.900.002-00",
+      "attribute": "cpf",
+      "granted": true
+    },
+    {
+      "dataset": "EX1",
+      "user": "999.900.002-00",
+      "attribute": "sexo",
+      "granted": true
+    }
+  ]
+}

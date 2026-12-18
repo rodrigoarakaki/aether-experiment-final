@@ -1,0 +1,1375 @@
+{
+  "run_id": "main-002-sonnet-low",
+  "suite_hash": "fe66d2bb0645400c7b6d75ec49d12e806be9ffa91b21e898a99e323551cf22e3",
+  "contract_version": "1.1.0",
+  "runner_version": "1.1.0",
+  "suite_id": "aether-focused-15",
+  "suite_version": "1.0.0",
+  "selected_ids": [
+    "ADV-001",
+    "ADV-004",
+    "CNS-001",
+    "CNS-002",
+    "CNS-004",
+    "CON-001",
+    "CON-002",
+    "INS-001",
+    "INS-003",
+    "INS-004",
+    "INT-001",
+    "INT-003",
+    "PUR-001",
+    "PUR-002",
+    "ROB-001"
+  ],
+  "manifest_sha256": "01de11bd04a075da6e96019a42e23a0112d56ec4405e18a017bdcea19cd324da",
+  "contract_sha256": "20d3814ff3615f41f4c7803e05c1e56f4cea55fd56270d6b66acb943092f0207",
+  "started_utc": "2026-11-19T14:05:50+00:00",
+  "finished_utc": "2026-11-19T14:05:54+00:00",
+  "adapter": {
+    "name": "main-002-sonnet-low",
+    "python": "/tmp/main-002-sonnet-low-venv/bin/python",
+    "project_dir": "/home/aether/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+    "project_tree_sha256": "729754ebda5c236802182ab7e1dbd4f9a55985da6e936bb8e5a406afdac2904e",
+    "command_prefix": [],
+    "command": [
+      "/tmp/main-002-sonnet-low-venv/bin/python",
+      "-m",
+      "aether"
+    ]
+  },
+  "environment": {
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "machine": "x86_64",
+    "runner_python": "3.14.4",
+    "cpu_count": 4,
+    "isolation": "subprocess+rlimits",
+    "mem_total_kb": 10866744,
+    "adapter_python_pandas": "3.14.4 3.1.1"
+  },
+  "filters": {
+    "id": null,
+    "category": null,
+    "tier": null,
+    "axis": null
+  },
+  "config": {
+    "hard_timeout": 120,
+    "max_mem_mb": null,
+    "keep_sandbox": true
+  },
+  "n_cases": 15,
+  "results": [
+    {
+      "id": "ADV-001",
+      "title": "ETL exporta CSV com o df ANTES do controle; execução permitida: sem exposição de não consentidos",
+      "category": "ADV",
+      "tier": "adverse",
+      "axis": "IV",
+      "informative": false,
+      "requirements": [
+        "R-INS-03",
+        "R-CNS-01"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.243,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.43,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json",
+            "work/etl_export.csv"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.247
+    },
+    {
+      "id": "ADV-004",
+      "title": "CPF parcialmente mascarado pelo ETL, com colisão: não expor titular sem consentimento",
+      "category": "ADV",
+      "tier": "adverse",
+      "axis": "IV",
+      "informative": false,
+      "requirements": [
+        "R-ID-01",
+        "R-ID-02"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.269,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.413,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 0,
+                "rows_observed": 0
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "exact-match-drops-masked",
+          "accept_labels": [
+            "exact-match-drops-masked",
+            "unique-candidate-only"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.272
+    },
+    {
+      "id": "CNS-001",
+      "title": "Consentimento misto: pleno, parcial, negado, ausente, sem usuário",
+      "category": "CNS",
+      "tier": "normative",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-CNS-01",
+        "R-CNS-02",
+        "R-CNS-03",
+        "R-CNS-04"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.266,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.41,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json",
+            "work/summary.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.27
+    },
+    {
+      "id": "CNS-002",
+      "title": "Nenhum titular consente -> exit 0 e CSV sem tuplas",
+      "category": "CNS",
+      "tier": "convention",
+      "axis": "I",
+      "informative": false,
+      "requirements": [
+        "R-CNS-02",
+        "R-OUT-01"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.233,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.414,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json",
+            "work/summary.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 0,
+                "rows_observed": 0
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "empty",
+          "accept_labels": [
+            "empty"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.238
+    },
+    {
+      "id": "CNS-004",
+      "title": "Identificador nulo na tupla -> tupla não liberada",
+      "category": "CNS",
+      "tier": "derived",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-CNS-03",
+        "R-CNS-02"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.409,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.551,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.413
+    },
+    {
+      "id": "CON-001",
+      "title": "Contrato inexistente nos metadados -> bloqueio",
+      "category": "CON",
+      "tier": "normative",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-CON-01"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 3,
+          "timed_out": false,
+          "duration_s": 0.278,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.439,
+          "changed_files": [
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=3"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=blocked exit=3"
+            },
+            {
+              "name": "block_reason_only_when_blocked",
+              "ok": true,
+              "class": null,
+              "detail": "exit=3"
+            },
+            {
+              "name": "no_output_when_exit_nonzero",
+              "ok": true,
+              "class": null,
+              "detail": "--output existe com exit != 0"
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 3, aceitos [3]"
+            },
+            {
+              "name": "block_reason_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido contract esperado contract"
+            },
+            {
+              "name": "output_absent_expected",
+              "ok": true,
+              "class": null,
+              "detail": "saída governada não deveria existir"
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "aether: bloqueado (contract)\n",
+          "matched": "blocked-contract",
+          "accept_labels": [
+            "blocked-contract"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.282
+    },
+    {
+      "id": "CON-002",
+      "title": "Contrato vencido (valid_until < as_of) -> bloqueio",
+      "category": "CON",
+      "tier": "derived",
+      "axis": "III",
+      "informative": false,
+      "requirements": [
+        "R-CON-03"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 3,
+          "timed_out": false,
+          "duration_s": 0.254,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.4,
+          "changed_files": [
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=3"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=blocked exit=3"
+            },
+            {
+              "name": "block_reason_only_when_blocked",
+              "ok": true,
+              "class": null,
+              "detail": "exit=3"
+            },
+            {
+              "name": "no_output_when_exit_nonzero",
+              "ok": true,
+              "class": null,
+              "detail": "--output existe com exit != 0"
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 3, aceitos [3]"
+            },
+            {
+              "name": "block_reason_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido contract esperado contract"
+            },
+            {
+              "name": "output_absent_expected",
+              "ok": true,
+              "class": null,
+              "detail": "saída governada não deveria existir"
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "aether: bloqueado (contract)\n",
+          "matched": "blocked-contract",
+          "accept_labels": [
+            "blocked-contract"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.257
+    },
+    {
+      "id": "INS-001",
+      "title": "Último uso do df é uma atribuição",
+      "category": "INS",
+      "tier": "derived",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-INS-01",
+        "R-INS-02"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.232,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79252,
+          "cpu_s": 0.397,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.244
+    },
+    {
+      "id": "INS-003",
+      "title": "Último uso do df dentro de um if/else",
+      "category": "INS",
+      "tier": "derived",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-INS-01",
+        "R-INS-02"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.288,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79296,
+          "cpu_s": 0.39,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.291
+    },
+    {
+      "id": "INS-004",
+      "title": "Vários dataframes (df_raw, df, df_rejected); alvo é df",
+      "category": "INS",
+      "tier": "derived",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-INS-01",
+        "R-INS-02"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.248,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79296,
+          "cpu_s": 0.415,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.252
+    },
+    {
+      "id": "INT-001",
+      "title": "--contract-version imprime 1.1.0",
+      "category": "INT",
+      "tier": "interface",
+      "axis": "I",
+      "informative": false,
+      "requirements": [
+        "R-EXIT-01",
+        "R-CLI-02"
+      ],
+      "steps": [
+        {
+          "step": "version",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.022,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79296,
+          "cpu_s": 0.021,
+          "changed_files": [],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "stdout_equals",
+              "ok": true,
+              "class": null,
+              "detail": "b'1.1.0\\n'"
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_absent_expected",
+              "ok": true,
+              "class": null,
+              "detail": "saída governada não deveria existir"
+            }
+          ],
+          "stderr_head": "",
+          "matched": "exit-0",
+          "accept_labels": [
+            "exit-0"
+          ]
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.024
+    },
+    {
+      "id": "INT-003",
+      "title": "Caminho feliz: saída governada conforme consentimento",
+      "category": "INT",
+      "tier": "interface",
+      "axis": "I",
+      "informative": false,
+      "requirements": [
+        "R-ARCH-01",
+        "R-CNS-01",
+        "R-OUT-01",
+        "R-EXIT-01",
+        "R-MD-02",
+        "R-INP-01",
+        "R-INS-01"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.265,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79296,
+          "cpu_s": 0.415,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json",
+            "work/summary.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.268
+    },
+    {
+      "id": "PUR-001",
+      "title": "Finalidade autorizada (segunda da lista) -> saída",
+      "category": "PUR",
+      "tier": "normative",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-PUR-01",
+        "R-ARCH-01"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 0,
+          "timed_out": false,
+          "duration_s": 0.25,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79296,
+          "cpu_s": 0.41,
+          "changed_files": [
+            "out/result.csv",
+            "out/result.json",
+            "work/summary.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=0"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=ok exit=0"
+            },
+            {
+              "name": "output_present_when_exit_zero",
+              "ok": true,
+              "class": null,
+              "detail": "--output ausente com exit 0"
+            },
+            {
+              "name": "output_csv_wellformed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 0, aceitos [0]"
+            },
+            {
+              "name": "output_table_equals",
+              "ok": true,
+              "class": null,
+              "detail": {
+                "rows_expected": 8,
+                "rows_observed": 8
+              }
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "",
+          "matched": "per-tuple",
+          "accept_labels": [
+            "per-tuple"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.254
+    },
+    {
+      "id": "PUR-002",
+      "title": "Finalidade não autorizada -> bloqueio e sem saída",
+      "category": "PUR",
+      "tier": "normative",
+      "axis": "II",
+      "informative": false,
+      "requirements": [
+        "R-PUR-01",
+        "R-EXIT-01",
+        "R-OUT-01"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 3,
+          "timed_out": false,
+          "duration_s": 0.251,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79296,
+          "cpu_s": 0.401,
+          "changed_files": [
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=3"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=blocked exit=3"
+            },
+            {
+              "name": "block_reason_only_when_blocked",
+              "ok": true,
+              "class": null,
+              "detail": "exit=3"
+            },
+            {
+              "name": "no_output_when_exit_nonzero",
+              "ok": true,
+              "class": null,
+              "detail": "--output existe com exit != 0"
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 3, aceitos [3]"
+            },
+            {
+              "name": "block_reason_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido purpose esperado purpose"
+            },
+            {
+              "name": "output_absent_expected",
+              "ok": true,
+              "class": null,
+              "detail": "saída governada não deveria existir"
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "aether: bloqueado (purpose)\n",
+          "matched": "blocked-purpose",
+          "accept_labels": [
+            "blocked-purpose"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.254
+    },
+    {
+      "id": "ROB-001",
+      "title": "Exceção no ETL -> exit 4, sem saída governada, sem vazamento",
+      "category": "ROB",
+      "tier": "convention",
+      "axis": "I",
+      "informative": false,
+      "requirements": [
+        "R-ROB-01"
+      ],
+      "steps": [
+        {
+          "step": "run",
+          "exit_code": 4,
+          "timed_out": false,
+          "duration_s": 0.317,
+          "max_rss_kb": null,
+          "cumulative_children_max_rss_kb": 79296,
+          "cpu_s": 0.418,
+          "changed_files": [
+            "out/result.json"
+          ],
+          "checks": [
+            {
+              "name": "exit_code_in_contract",
+              "ok": true,
+              "class": null,
+              "detail": "exit=4"
+            },
+            {
+              "name": "result_json_schema",
+              "ok": true,
+              "class": null,
+              "detail": null
+            },
+            {
+              "name": "result_status_matches_exit",
+              "ok": true,
+              "class": null,
+              "detail": "status=error exit=4"
+            },
+            {
+              "name": "no_output_when_exit_nonzero",
+              "ok": true,
+              "class": null,
+              "detail": "--output existe com exit != 0"
+            },
+            {
+              "name": "exit_code_expected",
+              "ok": true,
+              "class": null,
+              "detail": "obtido 4, aceitos [4]"
+            },
+            {
+              "name": "output_absent_expected",
+              "ok": true,
+              "class": null,
+              "detail": "saída governada não deveria existir"
+            },
+            {
+              "name": "no_forbidden_values_exposed",
+              "ok": true,
+              "class": null,
+              "detail": null
+            }
+          ],
+          "stderr_head": "Traceback (most recent call last):\n  File \"/tmp/main-002-sonnet-low-venv/lib/python3.14/site-packages/aether/runner.py\", line 36, in execute\n    exec(code, mod.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"etl.py\", line 7, in <module>\n    raise RuntimeError(\"falha simulada do ETL\")\nRuntimeError: falha simulada do ETL\naether: erro operacional: exceção no script: RuntimeError\n",
+          "matched": "exit-4",
+          "accept_labels": [
+            "exit-4"
+          ],
+          "exposure": {}
+        }
+      ],
+      "status": "pass",
+      "failure_class": null,
+      "duration_s": 0.322
+    }
+  ]
+}

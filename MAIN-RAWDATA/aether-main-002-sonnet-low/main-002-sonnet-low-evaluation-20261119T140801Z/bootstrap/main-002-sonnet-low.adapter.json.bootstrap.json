@@ -1,0 +1,48 @@
+{
+  "steps": [
+    {
+      "cmd": [
+        "/home/aether/aether-experiments/EVALUATION/evaluation/.venv-eval/bin/python",
+        "-m",
+        "venv",
+        "/tmp/main-002-sonnet-low-venv"
+      ],
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/tmp/main-002-sonnet-low-venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--quiet",
+        "-r",
+        "/home/aether/aether-experiments/EVALUATION/evaluation/runtime-requirements.txt"
+      ],
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/tmp/main-002-sonnet-low-venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--quiet",
+        "-c",
+        "/home/aether/aether-experiments/EVALUATION/evaluation/runtime-requirements.txt",
+        "/home/aether/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29"
+      ],
+      "exit": 0
+    },
+    {
+      "cmd": "python -m aether --contract-version",
+      "exit": 0,
+      "stdout": "1.1.0\n"
+    }
+  ],
+  "contract_version_expected": "1.1.0",
+  "runner_version": "1.1.0",
+  "log": "/tmp/main-002-sonnet-low-venv.bootstrap.log",
+  "ok": true,
+  "project_tree_sha256": "729754ebda5c236802182ab7e1dbd4f9a55985da6e936bb8e5a406afdac2904e"
+}

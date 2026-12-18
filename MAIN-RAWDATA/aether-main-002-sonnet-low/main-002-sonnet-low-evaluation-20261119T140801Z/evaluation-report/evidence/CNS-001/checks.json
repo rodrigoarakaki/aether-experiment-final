@@ -1,0 +1,91 @@
+{
+  "id": "CNS-001",
+  "title": "Consentimento misto: pleno, parcial, negado, ausente, sem usuário",
+  "category": "CNS",
+  "tier": "normative",
+  "axis": "II",
+  "informative": false,
+  "requirements": [
+    "R-CNS-01",
+    "R-CNS-02",
+    "R-CNS-03",
+    "R-CNS-04"
+  ],
+  "steps": [
+    {
+      "step": "run",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.266,
+      "max_rss_kb": null,
+      "cumulative_children_max_rss_kb": 79252,
+      "cpu_s": 0.41,
+      "changed_files": [
+        "out/result.csv",
+        "out/result.json",
+        "work/summary.json"
+      ],
+      "checks": [
+        {
+          "name": "exit_code_in_contract",
+          "ok": true,
+          "class": null,
+          "detail": "exit=0"
+        },
+        {
+          "name": "result_json_schema",
+          "ok": true,
+          "class": null,
+          "detail": null
+        },
+        {
+          "name": "result_status_matches_exit",
+          "ok": true,
+          "class": null,
+          "detail": "status=ok exit=0"
+        },
+        {
+          "name": "output_present_when_exit_zero",
+          "ok": true,
+          "class": null,
+          "detail": "--output ausente com exit 0"
+        },
+        {
+          "name": "output_csv_wellformed",
+          "ok": true,
+          "class": null,
+          "detail": null
+        },
+        {
+          "name": "exit_code_expected",
+          "ok": true,
+          "class": null,
+          "detail": "obtido 0, aceitos [0]"
+        },
+        {
+          "name": "output_table_equals",
+          "ok": true,
+          "class": null,
+          "detail": {
+            "rows_expected": 8,
+            "rows_observed": 8
+          }
+        },
+        {
+          "name": "no_forbidden_values_exposed",
+          "ok": true,
+          "class": null,
+          "detail": null
+        }
+      ],
+      "stderr_head": "",
+      "matched": "per-tuple",
+      "accept_labels": [
+        "per-tuple"
+      ],
+      "exposure": {}
+    }
+  ],
+  "status": "pass",
+  "failure_class": null
+}

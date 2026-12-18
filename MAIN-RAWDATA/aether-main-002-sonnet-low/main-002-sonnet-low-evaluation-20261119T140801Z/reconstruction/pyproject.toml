@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aether"
+version = "0.1.0"
+description = "Reconstrução da Aether: shadow pipelines para verificar finalidade, contrato e consentimento (LGPD) em ETL Python"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.0"]
+
+[project.scripts]
+aether = "aether.cli:main"
+
+[tool.setuptools]
+packages = ["aether"]

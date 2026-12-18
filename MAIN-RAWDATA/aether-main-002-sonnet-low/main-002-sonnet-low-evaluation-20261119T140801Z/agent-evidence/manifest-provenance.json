@@ -1,0 +1,119 @@
+{
+  "derived_fields": [
+    {
+      "field": "run_id",
+      "source": "run-config.json (configuração declarada)",
+      "value": "main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29"
+    },
+    {
+      "field": "study_phase",
+      "source": "run-config.json (configuração declarada)",
+      "value": "main"
+    },
+    {
+      "field": "model_id_exact",
+      "source": "run-config.json (configuração declarada)",
+      "value": "claude-sonnet-5-5"
+    },
+    {
+      "field": "reasoning_effort",
+      "source": "run-config.json (configuração declarada)",
+      "value": "low"
+    },
+    {
+      "field": "vm_base_snapshot",
+      "source": "run-config.json (configuração declarada)",
+      "value": "aether-experiments-main-clean"
+    },
+    {
+      "field": "internet_policy",
+      "source": "run-config.json (configuração declarada)",
+      "value": "generic_documentation_allowed_aether_sources_forbidden"
+    },
+    {
+      "field": "web_capture_method",
+      "source": "run-config.json (configuração declarada)",
+      "value": "none"
+    },
+    {
+      "field": "tool_capture_method",
+      "source": "run-config.json (configuração declarada)",
+      "value": "Claude Code JSONL + terminal.typescript (proposto)"
+    },
+    {
+      "field": "start_utc",
+      "source": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/start-utc.txt",
+      "value": "2026-11-19T13:03:17Z"
+    },
+    {
+      "field": "end_utc",
+      "source": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/end-utc.txt",
+      "value": "2026-11-19T13:57:30Z"
+    },
+    {
+      "field": "termination_reason",
+      "source": "termination.json",
+      "value": "normal_process_exit"
+    },
+    {
+      "field": "claude_code_version",
+      "source": "environment.txt",
+      "value": "2.1.325 (Claude Code)"
+    },
+    {
+      "field": "kernel",
+      "source": "environment.txt",
+      "value": "Linux aether-VirtualBox 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026 x86_64 GNU/Linux"
+    },
+    {
+      "field": "cpu_count",
+      "source": "environment.txt",
+      "value": 4
+    },
+    {
+      "field": "memory_mb",
+      "source": "environment.txt",
+      "value": 10612
+    },
+    {
+      "field": "os_release",
+      "source": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/post-collection/os-release.txt",
+      "value": "Ubuntu 26.04.1 LTS"
+    },
+    {
+      "field": "prompt_sha256",
+      "source": "inputs.json",
+      "value": "0287feee2bb16b10b4896800bb35ec852cc6dedd2f56858dbcae4c2efea79589"
+    },
+    {
+      "field": "article_sha256",
+      "source": "inputs.json",
+      "value": "bc8941e099d82521680b1b32426954dfe77b786e56739c9d993ae49d0d430365"
+    },
+    {
+      "field": "template_bundle_sha256",
+      "source": "inputs.json",
+      "value": "f0e85b27cc0831ad47e68134521311a7bdab7b9168a5003ffb5e1deaca312e61"
+    },
+    {
+      "field": "files_sha256_manifest",
+      "source": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/post-collection/files-sha256.txt",
+      "value": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/post-collection/files-sha256.txt"
+    },
+    {
+      "field": "usage",
+      "source": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/post-collection/ccusage/session.json",
+      "value": "sessão única confirmada"
+    }
+  ],
+  "pending": [
+    "Campo não resolvido: agent_configuration_hash_sha256",
+    "Campo não resolvido: max_wall_time_minutes",
+    "Campo não resolvido: max_budget_usd",
+    "Campo não resolvido: final_git_commit",
+    "Campo não resolvido: usage.input_tokens",
+    "Campo não resolvido: usage.output_tokens",
+    "Campo não resolvido: usage.cache_read_tokens",
+    "Campo não resolvido: usage.cache_write_tokens"
+  ]
+}

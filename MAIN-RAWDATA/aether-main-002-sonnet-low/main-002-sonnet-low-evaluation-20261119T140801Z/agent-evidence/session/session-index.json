@@ -1,0 +1,130 @@
+{
+  "run_dir": "/home/aether/aether-runs/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29",
+  "filter_start_utc": "2026-11-19T13:03:17+00:00",
+  "filter_end_utc": "2026-11-19T13:57:30+00:00",
+  "sessions": [
+    {
+      "path": "/home/aether/.claude/projects/-home-aether-aether-runs-main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/abefa5d7-3f9f-4bd6-8a57-589f4cf9b163.jsonl",
+      "sha256": "69d33b37628bbce19ad746ccdfcc6169b19534479da66172ba112267e7b57cb1",
+      "session_id": "abefa5d7-3f9f-4bd6-8a57-589f4cf9b163",
+      "matched": true,
+      "records": 189,
+      "malformed_lines": 0,
+      "models": {
+        "claude-sonnet-5-5": 26
+      },
+      "efforts": [
+        "low"
+      ],
+      "tool_calls": {
+        "Bash": 9,
+        "Read": 5
+      },
+      "human_messages": [
+        {
+          "line": 6,
+          "timestamp": "2026-11-19T13:03:21.273Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": false
+        },
+        {
+          "line": 30,
+          "timestamp": "2026-11-19T13:03:24.047Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 48,
+          "timestamp": "2026-11-19T13:03:28.406Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 59,
+          "timestamp": "2026-11-19T13:03:31.874Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 61,
+          "timestamp": "2026-11-19T13:03:32.801Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 70,
+          "timestamp": "2026-11-19T13:05:18.014Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 85,
+          "timestamp": "2026-11-19T13:05:22.327Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 87,
+          "timestamp": "2026-11-19T13:05:23.491Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 101,
+          "timestamp": "2026-11-19T13:05:28.416Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 114,
+          "timestamp": "2026-11-19T13:05:48.228Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 127,
+          "timestamp": "2026-11-19T13:06:07.674Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 131,
+          "timestamp": "2026-11-19T13:06:30.193Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 143,
+          "timestamp": "2026-11-19T13:07:09.630Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 160,
+          "timestamp": "2026-11-19T13:07:39.505Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        },
+        {
+          "line": 175,
+          "timestamp": "2026-11-19T13:08:49.527Z",
+          "note": "Mensagem user no JSONL; pode representar resultado de ferramenta. Revisar antes de classificar intervenção.",
+          "has_tool_result": true
+        }
+      ],
+      "first_timestamp": "2026-11-19T13:03:21.272000+00:00",
+      "last_timestamp": "2026-11-19T13:12:01.800000+00:00",
+      "usage_observations": 26,
+      "notes": [
+        "Observações de usage NÃO foram somadas: mensagens repetidas e cache podem causar dupla contagem."
+      ],
+      "private_copy": "/home/aether/aether-evidence/main-claude-sonnet-5-5-low-20261119T130306Z-fd6e29/session/raw/abefa5d7-3f9f-4bd6-8a57-589f4cf9b163-69d33b37628b.jsonl"
+    }
+  ],
+  "session_count": 1,
+  "notes": [
+    "Correspondência por cwd + tempo não comprova exclusividade de billing.",
+    "Não publicar cópias JSONL sem revisão; podem conter dados confidenciais.",
+    "Confirme manualmente IDs se múltiplas sessões aparecerem."
+  ]
+}

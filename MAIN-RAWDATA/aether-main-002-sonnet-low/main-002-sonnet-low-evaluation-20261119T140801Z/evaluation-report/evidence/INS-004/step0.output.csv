@@ -1,0 +1,9 @@
+cpf,nome,sexo,grupo,vacina,lote,dose,data_vacinacao,local
+900.001.037-00,Pessoa Sintética 0001,Masculino,Profissionais de saúde,Vacina Alfa,LOTE-00001,3,2021-04-11,Hospital Sintético
+900.002.074-00,,,Adultos,Vacina Gama,,3,2021-04-16,Policlínica Ação
+900.003.111-00,,,,,,,,
+,Pessoa Sintética 0006,Feminino,,Vacina Beta,,,,
+900.007.259-01,Pessoa Sintética 0007,Feminino,Idosos,Vacina Alfa,,1,2021-04-12,Policlínica Ação
+900.010.370-00,Pessoa Sintética 0010,Masculino,Adultos,Vacina Gama,LOTE-00010,2,2021-08-03,UBS São José
+900.011.407-00,Pessoa Sintética 0011,,,,,,,
+,,Feminino,,,,1,,Policlínica Ação

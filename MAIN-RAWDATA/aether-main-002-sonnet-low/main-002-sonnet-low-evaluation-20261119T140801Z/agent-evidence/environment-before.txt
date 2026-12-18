@@ -1,0 +1,5 @@
+claude_code_version=2.1.325 (Claude Code)
+kernel=7.0.0-43-generic
+cpu_count=4
+python_version=3.14.4
+memory_kib=10866744
